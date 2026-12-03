@@ -11,23 +11,23 @@ class L0Git < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.0/lgit-darwin-arm64.tar.gz"
-      sha256 "51697636c5f54883d39140ad276223ee7f22180be1bc0d3e9b5a504c1438e604"
+      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.1/lgit-darwin-arm64.tar.gz"
+      sha256 "72f27727e856356a3011a880a3cf5bcc7fa5efce9ffa244e2146833105d35e90"
     end
     on_intel do
-      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.0/lgit-darwin-amd64.tar.gz"
-      sha256 "1179df9fd491d219e30410151fe724ff278fc39cbec64f7fe156a4ec85d93b68"
+      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.1/lgit-darwin-amd64.tar.gz"
+      sha256 "c40601392fb231e2b38841b3ad9914537fa95e45030149814534a2dd651efa61"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.0/lgit-linux-arm64.tar.gz"
-      sha256 "066c32c5097df6bee13fc9f3dfb06b288210e7cea1eab26cf33c7680d448f5e8"
+      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.1/lgit-linux-arm64.tar.gz"
+      sha256 "a903b662a178d6a46783bc75d9f42632069d702b75d73dd79f235abd8efdebca"
     end
     on_intel do
-      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.0/lgit-linux-amd64.tar.gz"
-      sha256 "a6a95aca34bd810eff0117b77bf0ab7c7df935a7ae3c64f926f8b80cf485885a"
+      url "https://github.com/fabriziosalmi/l0-git/releases/download/v0.4.1/lgit-linux-amd64.tar.gz"
+      sha256 "457a22727ba74056dae7aed62ebe7c6277002d03d37d85f3a207a07505fd846c"
     end
   end
 
